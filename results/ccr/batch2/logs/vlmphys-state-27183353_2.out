@@ -1,0 +1,15 @@
+gru/disp test_id: 0.993 [0.988,0.996] n=1800
+gru/disp test_ood: 0.924 [0.911,0.936] n=1800
+gru/disp cf: 0.849 [0.822,0.872] n=800
+gru/disp test_id: 0.992 [0.987,0.995] n=1800
+gru/disp test_ood: 0.911 [0.897,0.923] n=1800
+gru/disp cf: 0.824 [0.796,0.849] n=800
+gru/disp test_id: 0.994 [0.989,0.997] n=1800
+gru/disp test_ood: 0.906 [0.892,0.919] n=1800
+gru/disp cf: 0.792 [0.763,0.819] n=800
+gru/disp test_id: 0.991 [0.985,0.994] n=1800
+gru/disp test_ood: 0.900 [0.885,0.913] n=1800
+gru/disp cf: 0.789 [0.759,0.816] n=800
+gru/disp test_id: 0.992 [0.986,0.995] n=1800
+gru/disp test_ood: 0.888 [0.872,0.902] n=1800
+gru/disp cf: 0.816 [0.788,0.842] n=800

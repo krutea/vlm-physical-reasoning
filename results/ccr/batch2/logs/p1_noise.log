@@ -1,0 +1,22 @@
+pybullet build time: Dec 13 2026 22:39:48
+block_test_id    sigma=  0mm  acc=1.000 [0.984,1.000] n=240
+block_test_id    sigma=  2mm  acc=0.996 [0.985,0.999] n=480
+block_test_id    sigma=  5mm  acc=0.971 [0.952,0.983] n=480
+block_test_id    sigma= 10mm  acc=0.912 [0.884,0.935] n=480
+block_test_id    sigma= 20mm  acc=0.835 [0.800,0.866] n=480
+block_test_id    sigma= 30mm  acc=0.762 [0.722,0.798] n=480
+block_test_id    sigma= 50mm  acc=0.713 [0.670,0.751] n=480
+block_test_ood   sigma=  0mm  acc=1.000 [0.984,1.000] n=240
+block_test_ood   sigma=  2mm  acc=0.990 [0.976,0.996] n=480
+block_test_ood   sigma=  5mm  acc=0.954 [0.932,0.970] n=480
+block_test_ood   sigma= 10mm  acc=0.912 [0.884,0.935] n=480
+block_test_ood   sigma= 20mm  acc=0.848 [0.813,0.877] n=480
+block_test_ood   sigma= 30mm  acc=0.777 [0.738,0.812] n=480
+block_test_ood   sigma= 50mm  acc=0.731 [0.690,0.769] n=480
+block_cf         sigma=  0mm  acc=1.000 [0.969,1.000] n=120
+block_cf         sigma=  2mm  acc=0.954 [0.920,0.974] n=240
+block_cf         sigma=  5mm  acc=0.871 [0.822,0.907] n=240
+block_cf         sigma= 10mm  acc=0.692 [0.631,0.747] n=240
+block_cf         sigma= 20mm  acc=0.596 [0.533,0.656] n=240
+block_cf         sigma= 30mm  acc=0.608 [0.545,0.668] n=240
+block_cf         sigma= 50mm  acc=0.542 [0.478,0.604] n=240

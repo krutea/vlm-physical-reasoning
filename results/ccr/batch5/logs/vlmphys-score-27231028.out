@@ -1,0 +1,41 @@
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+/user/krutidat/DL_Final_Project/venv/lib/python3.9/site-packages/transformers/models/auto/modeling_auto.py:2284: FutureWarning: The class `AutoModelForVision2Seq` is deprecated and will be removed in v5.0. Please use `AutoModelForImageTextToText` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:00<00:00,  9.91it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 18.08it/s]
+class0 ids [623, 784, 27992] ['St', 'ST', 'stable'] class1 ids [359, 1806, 1861] ['un', 'Un', 'UN']
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+/user/krutidat/DL_Final_Project/venv/lib/python3.9/site-packages/transformers/models/auto/modeling_auto.py:2284: FutureWarning: The class `AutoModelForVision2Seq` is deprecated and will be removed in v5.0. Please use `AutoModelForImageTextToText` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.35it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.31it/s]
+class0 ids [623, 784, 27992] ['St', 'ST', 'stable'] class1 ids [359, 1806, 1861] ['un', 'Un', 'UN']
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+/user/krutidat/DL_Final_Project/venv/lib/python3.9/site-packages/transformers/models/auto/modeling_auto.py:2284: FutureWarning: The class `AutoModelForVision2Seq` is deprecated and will be removed in v5.0. Please use `AutoModelForImageTextToText` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.26it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.22it/s]
+class0 ids [623, 784, 27992] ['St', 'ST', 'stable'] class1 ids [359, 1806, 1861] ['un', 'Un', 'UN']
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+/user/krutidat/DL_Final_Project/venv/lib/python3.9/site-packages/transformers/models/auto/modeling_auto.py:2284: FutureWarning: The class `AutoModelForVision2Seq` is deprecated and will be removed in v5.0. Please use `AutoModelForImageTextToText` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.47it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.43it/s]
+class0 ids [623, 784, 27992] ['St', 'ST', 'stable'] class1 ids [359, 1806, 1861] ['un', 'Un', 'UN']
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+/user/krutidat/DL_Final_Project/venv/lib/python3.9/site-packages/transformers/models/auto/modeling_auto.py:2284: FutureWarning: The class `AutoModelForVision2Seq` is deprecated and will be removed in v5.0. Please use `AutoModelForImageTextToText` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.72it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.68it/s]
+class0 ids [623, 784, 27992] ['St', 'ST', 'stable'] class1 ids [359, 1806, 1861] ['un', 'Un', 'UN']
+The image processor of type `Qwen2VLImageProcessor` is now loaded as a fast processor by default, even if the model checkpoint was saved with a slow processor. This is a breaking change and may produce slightly different outputs. To continue using the slow processor, instantiate this class with `use_fast=False`. Note that this behavior will be extended to all models in a future release.
+/user/krutidat/DL_Final_Project/venv/lib/python3.9/site-packages/transformers/models/auto/modeling_auto.py:2284: FutureWarning: The class `AutoModelForVision2Seq` is deprecated and will be removed in v5.0. Please use `AutoModelForImageTextToText` instead.
+  warnings.warn(
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.51it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 19.47it/s]
+Traceback (most recent call last):
+  File "/user/krutidat/DL_Final_Project/src/vlm/score_vlm.py", line 67, in <module>
+    main()
+  File "/user/krutidat/DL_Final_Project/src/vlm/score_vlm.py", line 34, in main
+    assert not (set(ids0) & set(ids1)), f"class words share first tokens: {ids0} {ids1}"
+AssertionError: class words share first tokens: [34, 20666, 26104] [34, 1830, 2507]

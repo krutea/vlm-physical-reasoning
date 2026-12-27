@@ -1,0 +1,900 @@
+{"id": 0, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 0, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 0, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 1, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 1, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 1, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 2, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 2, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 2, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 3, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 3, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 3, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 4, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 4, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 4, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 5, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 5, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 5, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 6, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 6, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in a", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 6, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 7, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 7, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 7, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 8, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 8, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 8, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 9, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 9, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 9, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 10, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 10, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 10, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 11, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 11, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 11, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 12, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 12, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 12, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 13, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 13, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 13, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 14, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 14, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 14, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 15, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 15, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 15, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 16, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 16, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 16, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 17, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 17, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 17, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 18, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 18, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 18, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 19, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 19, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 19, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 20, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 20, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 20, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 21, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 21, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 21, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 22, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 22, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 22, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 23, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 23, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 23, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 24, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 24, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 24, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 25, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 25, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 25, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 26, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 26, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 26, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 27, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 27, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 27, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 28, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 28, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 28, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 29, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 29, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 29, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 30, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 30, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 30, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 31, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 31, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 31, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 32, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 32, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 32, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 33, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 33, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 33, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 34, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 34, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 34, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 35, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 35, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 35, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 36, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 36, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 36, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 37, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 37, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 37, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 38, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 38, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 38, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 39, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 39, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 39, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 40, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 40, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 40, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 41, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 41, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 41, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 42, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 42, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 42, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 43, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 43, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 43, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 44, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 44, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 44, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 45, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 45, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 45, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 46, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 46, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 46, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 47, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 47, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 47, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 48, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 48, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 48, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 49, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 49, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 49, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 50, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 50, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 50, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 51, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 51, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 51, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 52, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 52, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 52, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 53, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 53, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 53, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 54, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 54, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 54, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 55, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 55, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 55, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 56, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 56, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 56, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 57, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 57, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 57, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 58, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 58, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 58, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 59, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 59, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 59, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 60, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 60, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 60, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 61, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 61, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 61, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 62, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 62, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 62, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 63, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 63, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 63, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 64, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 64, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 64, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 65, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 65, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 65, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 66, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 66, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 66, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 67, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 67, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 67, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 68, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 68, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 68, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 69, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 69, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 69, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 70, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 70, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 70, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 71, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 71, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 71, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 72, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 72, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 72, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 73, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 73, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 73, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 74, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 74, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 74, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 75, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 75, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 75, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 76, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 76, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 76, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 77, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 77, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 77, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 78, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 78, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 78, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 79, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 79, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 79, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 80, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 80, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 80, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 81, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 81, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 81, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 82, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 82, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 82, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 83, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 83, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 83, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 84, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 84, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 84, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 85, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 85, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 85, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 86, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 86, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 86, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 87, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 87, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 87, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 88, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 88, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 88, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 89, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 89, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 89, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 90, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 90, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 90, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 91, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 91, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 91, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 92, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 92, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 92, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 93, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 93, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 93, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 94, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 94, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 94, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 95, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 95, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 95, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 96, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 96, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 96, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 97, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 97, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 97, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 98, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 98, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 98, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 99, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 99, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 99, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 100, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 100, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 100, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 101, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 101, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 101, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 102, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 102, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 102, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 103, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 103, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 103, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 104, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 104, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 104, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 105, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 105, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 105, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 106, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 106, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 106, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 107, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 107, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 107, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 108, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 108, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 108, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 109, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 109, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 109, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 110, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 110, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 110, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 111, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 111, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 111, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 112, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 112, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 112, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 113, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 113, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 113, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 114, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 114, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 114, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 115, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 115, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 115, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 116, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 116, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 116, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 117, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 117, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 117, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 118, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 118, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 118, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 119, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 119, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 119, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 120, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 120, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 120, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 121, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 121, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 121, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 122, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 122, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 122, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 123, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 123, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 123, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 124, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 124, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 124, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 125, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 125, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 125, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 126, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 126, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 126, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 127, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 127, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 127, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 128, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 128, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 128, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 129, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 129, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 129, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 130, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 130, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 130, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 131, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 131, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 131, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 132, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 132, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 132, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 133, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 133, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 133, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 134, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 134, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 134, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 135, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 135, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 135, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 136, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 136, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 136, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 137, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 137, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 137, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 138, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 138, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 138, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 139, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 139, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 139, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 140, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 140, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 140, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 141, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 141, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 141, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 142, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 142, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 142, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 143, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 143, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 143, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 144, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 144, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 144, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 145, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 145, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 145, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 146, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 146, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 146, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 147, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 147, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 147, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 148, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 148, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 148, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 149, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 149, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 149, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 150, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 150, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 150, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 151, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 151, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 151, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 152, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 152, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 152, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 153, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 153, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 153, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 154, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 154, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 154, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 155, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 155, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 155, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 156, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 156, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 156, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 157, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 157, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 157, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 158, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 158, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 158, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 159, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 159, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 159, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 160, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 160, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 160, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 161, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 161, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 161, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 162, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 162, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 162, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 163, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 163, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 163, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 164, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 164, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 164, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 165, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 165, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 165, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 166, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 166, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 166, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 167, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 167, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 167, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 168, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 168, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 168, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 169, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 169, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 169, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 170, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 170, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 170, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 171, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 171, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 171, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 172, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 172, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 172, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 173, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 173, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 173, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 174, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 174, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 174, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 175, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 175, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 175, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 176, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 176, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 176, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 177, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 177, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 177, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 178, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 178, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 178, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 179, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 179, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 179, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 180, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 180, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 180, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 181, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 181, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 181, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 182, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 182, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 182, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 183, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 183, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 183, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 184, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 184, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 184, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 185, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 185, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 185, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 186, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 186, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 186, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 187, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 187, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 187, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 188, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 188, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 188, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 189, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 189, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 189, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 190, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 190, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 190, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 191, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 191, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 191, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 192, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 192, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 192, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 193, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 193, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 193, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 194, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 194, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 194, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 195, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 195, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 195, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 196, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 196, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 196, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 197, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 197, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 197, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 198, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 198, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 198, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 199, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 199, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 199, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 200, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 200, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 200, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 201, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 201, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 201, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 202, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 202, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 202, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 203, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 203, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 203, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 204, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 204, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 204, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 205, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 205, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 205, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 206, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 206, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 206, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 207, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 207, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 207, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 208, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 208, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 208, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 209, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 209, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 209, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 210, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 210, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 210, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 211, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 211, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 211, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 212, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 212, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 212, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 213, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 213, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 213, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 214, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 214, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 214, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 215, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 215, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 215, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 216, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 216, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 216, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 217, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 217, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 217, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 218, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 218, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 218, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 219, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 219, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 219, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 220, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 220, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 220, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 221, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 221, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates CLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 221, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 222, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 222, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 222, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 223, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 223, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 223, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 224, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 224, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 224, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 225, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 225, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 225, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 226, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 226, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 226, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 227, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 227, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 227, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 228, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 228, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 228, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 229, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 229, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 229, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 230, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 230, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 230, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 231, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 231, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 231, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 232, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 232, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 232, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 233, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 233, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 233, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 234, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 234, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 234, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 235, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 235, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 235, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 236, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 236, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 236, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 237, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 237, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 237, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 238, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 238, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 238, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 239, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 239, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 239, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 240, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 240, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 240, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 241, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 241, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 241, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 242, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 242, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 242, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 243, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 243, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 243, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 244, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 244, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 244, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 245, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 245, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 245, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 246, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 246, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 246, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 247, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 247, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 247, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 248, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 248, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 248, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 249, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 249, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 249, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 250, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 250, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 250, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 251, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 251, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 251, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 252, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 252, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 252, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 253, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 253, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 253, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 254, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 254, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 254, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 255, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 255, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 255, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 256, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 256, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 256, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 257, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 257, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 257, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 258, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 258, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 258, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 259, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 259, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 259, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 260, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 260, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 260, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 261, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 261, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 261, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 262, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 262, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 262, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 263, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 263, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 263, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 264, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 264, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 264, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 265, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 265, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 265, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 266, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 266, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 266, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 267, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 267, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 267, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 268, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 268, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 268, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 269, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 269, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 269, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 270, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 270, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 270, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 271, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 271, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 271, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 272, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 272, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 272, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 273, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 273, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 273, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 274, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 274, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 274, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 275, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 275, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 275, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 276, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 276, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 276, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 277, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 277, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 277, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 278, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 278, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 278, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 279, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 279, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 279, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 280, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 280, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 280, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 281, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 281, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 281, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 282, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 282, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 282, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 283, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 283, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 283, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 284, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 284, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 284, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 285, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 285, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 285, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 286, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 286, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 286, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 287, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 287, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 287, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 288, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 288, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 288, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 289, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 289, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 289, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 290, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 290, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 290, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 291, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 291, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 291, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 292, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 292, "prompt": 1, "label": 0, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 292, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 293, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 293, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 293, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 294, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 294, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 294, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 295, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 295, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 295, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 296, "prompt": 0, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 296, "prompt": 1, "label": 0, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 296, "prompt": 2, "label": 0, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 6, "margin": NaN, "pair": null, "role": null}
+{"id": 297, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 297, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 297, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 298, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 298, "prompt": 1, "label": 1, "pred": 0, "raw": "The red-outlined gear rotates clockwise.", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 298, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 7, "margin": NaN, "pair": null, "role": null}
+{"id": 299, "prompt": 0, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 299, "prompt": 1, "label": 1, "pred": null, "raw": "The red-outlined gear rotates in the", "n": 8, "margin": NaN, "pair": null, "role": null}
+{"id": 299, "prompt": 2, "label": 1, "pred": 1, "raw": "COUNTERCLOCKWISE", "n": 8, "margin": NaN, "pair": null, "role": null}

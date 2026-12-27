@@ -1,0 +1,6 @@
+pybullet build time: Dec 13 2026 22:39:48
+block_train: 4800 scenes, unstable/ccw fraction 0.500, n values [2, 3, 4]
+block_val: 1200 scenes, unstable/ccw fraction 0.500, n values [2, 3, 4]
+block_test_id: 1200 scenes, unstable/ccw fraction 0.500, n values [2, 3, 4]
+block_test_ood: 1200 scenes, unstable/ccw fraction 0.500, n values [5, 6, 7]
+block_cf: 320 scenes, unstable/ccw fraction 0.500, n values [3, 4, 5, 6]

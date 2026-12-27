@@ -1,0 +1,480 @@
+\documentclass[11pt]{article}
+
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage[authoryear,round,sort]{natbib}
+\setlength{\bibhang}{0.5in}
+\usepackage[hidelinks]{hyperref}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta,shapes.geometric,fit,calc}
+
+\setlist{itemsep=2pt,topsep=4pt}
+\setlength{\emergencystretch}{3em}
+
+\newcommand{\acc}{\mathrm{Acc}}
+
+\title{\textbf{Do Vision-Language Models Understand Physics?}\\[2pt]
+\large Diagnosing and Addressing Moravec's Paradox in Multimodal AI}
+\author{Kruti Dataram \\
+\small Department of Computer Science and Engineering, University at Buffalo\\
+\small CSE 676A (Deep Learning) --- Project Report}
+\date{}
+
+\begin{document}
+\maketitle
+
+% ---------------------------------------------------------------- ABSTRACT
+
+\begin{abstract}
+Vision-language models (VLMs) can describe photographs fluently, but predicting what a physical scene will \emph{do} is a distinct skill: a modern instance of Moravec's paradox. We investigate this gap using two procedurally generated tasks with exact simulator labels---block-stack stability and gear-train rotation direction---featuring a continuous difficulty parameter, matched counterfactual pairs, and a compositional split that tests extrapolation to larger scenes. Under greedy decoding, zero-shot Qwen2-VL (2B and 7B) answered \textsc{unstable} for almost every block scene, so we instead scored the two answers by token probability. This yields only weak sensitivity to stability (AUC $0.55$--$0.66$, largely indistinguishable from chance), no sensitivity to a one-block counterfactual change, and no measurable benefit from receiving the exact scene state as text: the image-versus-text perception gap is indistinguishable from zero. Small models trained from scratch on 7{,}500 simulated scenes achieve $94\%$ (CNN) in distribution but drop $9$ points on taller towers ($84.6\%$ out of distribution); given the exact state, a GRU that shares weights across levels reaches $88$--$91\%$ out of distribution, whereas an MLP on the same input falls to $59\%$. An analysis of simulator tool use indicates that extracted state must be accurate to roughly $5$\,mm to maintain $95\%$ accuracy. A LoRA fine-tuning pilot failed to learn the task at the scale we could afford. Our evidence is restricted to one VLM family at two sizes and to small evaluation sets, and we state these limitations explicitly.
+\end{abstract}
+
+% ---------------------------------------------------------------- 1 INTRO
+\section{Introduction}
+\label{sec:intro}
+
+Hans Moravec observed that high-level reasoning (chess, algebra) requires only a small amount
+of computation, while low-level perception and mobility require enormous amounts
+\citep{moravec1988mind}. Large VLMs seem to pose a challenge to this: they succeed on
+professional exams and can describe images in detail. However, captioning amounts to \emph{recognition}, whereas predicting the physical consequences of a scene amounts to \emph{simulation}. Cognitive scientists argue that humans tackle the latter using an approximate internal physics engine \citep{battaglia2013simulation, lake2017building}. Whether VLMs build anything comparable, or instead simply match pixels to text as patterns, is still an open question with practical implications for robotics, embodied agents, and safety-critical perception.
+
+This project follows a three-step structure:
+\begin{enumerate}[label=\textbf{\arabic*.}]
+  \item \textbf{Show the failure.} Determine where existing VLMs fail when making basic physical predictions.
+  \item \textbf{Explain why.} Identify what is lacking: either an accurate perception of the scene's state, or the capacity to reason forward from it.
+  \item \textbf{Propose a direction.} Design experiments and steps toward a better solution.
+\end{enumerate}
+
+\paragraph{Research questions.}
+\begin{description}[leftmargin=2.2em,style=nextline]
+\item[RQ1] How accurately do zero-shot VLMs forecast the outcome of simple physical scenes?
+\item[RQ2] Is the primary failure perceptual---the model misreads the scene---or inferential---the model cannot reason forward even when provided a correct description of the scene?
+\item[RQ3] Which interventions---tool use, supervised training, learned dynamics, or fine-tuning---reduce the gap, and do they generalize beyond the training distribution?
+\end{description}
+
+\paragraph{Contributions.}
+(i) Two simulator-labelled tasks with a difficulty control, counterfactual pairs designed to defeat shortcut heuristics, and a compositional extrapolation split (\S\ref{sec:benchmark}).
+(ii) A paired diagnostic comparing image versus text, along with a probability-based scoring protocol that avoids the constant-answer failure seen in greedy decoding (\S\ref{sec:method}).
+(iii) Measured results for zero-shot VLMs and for four interventions, including a clear separation of input modality from architecture (\S\ref{sec:results}), plus an explicit account of what each result does and does not demonstrate (\S\ref{sec:limits}).
+
+% ---------------------------------------------------------------- 2 RELATED
+\section{Related Work}
+\label{sec:related}
+
+\paragraph{Vision-based intuitive physics.}
+Early learning-based approaches trained CNNs to predict whether stacks of blocks would collapse
+\citep{lerer2016learning}. Benchmarks created since that time include PHYRE
+\citep{bakhtin2019phyre}, IntPhys \citep{riochet2018intphys}, CLEVRER
+\citep{yi2020clevrer}, and Physion \citep{bear2021physion}, which generally indicate that end-to-end trained models fall behind humans and transfer poorly to unfamiliar object arrangements. PhysBench \citep{chow2025physbench} extends this evaluation to current VLMs and reports substantial gaps in their understanding of the physical world. Our setting is narrower but more tightly controlled: exact simulator labels, a continuous difficulty parameter, and a diagnostic that identifies the source of failure rather than simply reporting accuracy.
+
+\paragraph{Perceptual constraints of VLMs.}
+\citet{tong2024eyes} and \citet{rahmanzadehgervi2024blind} show that VLMs make errors in judging basic visual relations (for example, whether two shapes are touching or intersecting). If these errors carry over to the geometric information needed for stability judgments, they would explain part of the failure we measure; our comparison of image versus text tests this directly.
+
+\paragraph{Dynamics that are learned and structured.}
+Object-centric models that are graph-based, such as Interaction Networks
+\citep{battaglia2016interaction}, gain the capability to predict the forward evolution of physical systems from object states. As a substitute for this family of models, we employ a simpler sequence model operating over the stack's levels
+(\S\ref{sec:solutions}).
+
+\paragraph{Tool use and simulation-grounded reasoning.}
+Language models can offload computation to external programs or tools
+\citep{schick2023toolformer,gao2023pal}, as well as Mind's Eye
+\citep{liu2023minds}, which grounds its reasoning by calling a physics simulator. We broaden this idea to the vision setting, where the added challenge is that the simulator's input must first be \emph{extracted from pixels}.
+
+\paragraph{Calibration and parameter-efficient fine-tuning.}
+Contemporary networks frequently exhibit overconfidence \citep{guo2017calibration}; we assess expected calibration error \citep{naeini2015obtaining} and employ MC dropout
+\citep{gal2016dropout} as a baseline for uncertainty. Parameter-efficient fine-tuning through LoRA \citep{hu2022lora} is our approach for adapting a VLM under a limited compute budget.
+
+% ---------------------------------------------------------------- 3 BENCHMARK
+\section{Task and Benchmark Design}
+\label{sec:benchmark}
+
+\paragraph{Task A: Block-stack stability.}
+A scene consists of a vertical stack of $n$ boxes (widths $0.22$--$0.50$\,m, heights $0.14$--$0.24$\,m, depth $0.30$\,m, friction $0.9$), with a random horizontal offset applied at each level. We run a PyBullet simulation \citep{coumans2021pybullet} for $T=3$\,s at $240$\,Hz under gravity, and the scene is marked as \emph{unstable} if any block displaces more than $\epsilon=0.05$\,m from its initial position:
+\begin{equation}
+  y_A(s) = \mathbf{1}\!\left[\max_{i\le n}\,\lVert p_i(T)-p_i(0)\rVert > \epsilon\right].
+\end{equation}
+\emph{Difficulty knob.} Let $m(s)$ denote the minimum, across levels $k$, of the distance between the center of mass of all objects above level $k$ and the nearer edge of the top face of the supporting block; $m(s)<0$ indicates an overhanging load that will topple. Scenes where $|m|$ is near zero appear visually ambiguous even to humans. We sample scenes equally across four $|m|$ bins ($0.004$--$0.015$, $0.015$--$0.03$, $0.03$--$0.06$, and $>0.06$\,m), with equal numbers per class. The label is the simulator's outcome; any scenes in which it conflicts with $\mathrm{sign}(m)$ are discarded.
+
+\paragraph{Counterfactual pairs.}
+To rule out shortcuts such as ``taller stacks fall'', we construct matched pairs $(s, s')$ that share identical colors, camera, and lighting, and differ only by a small horizontal shift of a single block (in steps of $5$\,mm), selected such that $y_A(s)\neq y_A(s')$. Any model relying on global appearance cannot rank such pairs above chance.
+
+\paragraph{Task B: Gear-train rotation.}
+A tree of $n$ tangent gears is drawn, and the input gear (marked) turns clockwise. The direction of the query gear (outlined in red) depends on whether its mesh distance
+$d(g_0,g_q)$ from the input is even or odd:
+\begin{equation}
+y_B(s) = \begin{cases}\text{clockwise} & d(g_0,g_q)\ \text{even},\\
+\text{counter-clockwise} & d(g_0,g_q)\ \text{odd}.\end{cases}
+\end{equation}
+Once the graph is read off the image, this task is almost purely a reasoning problem, so it complements Task A, where perceiving geometry also matters.
+
+\paragraph{Splits and bias control.}
+The classes are balanced, so the chance is $50\%$. The color, camera angle, and ground tone are randomized independently of the label. The split is \emph{compositional}: for blocks, training and in-distribution (ID) tests use $n\in\{2,3,4\}$, while the out-of-distribution (OOD) test uses $n\in\{5,6,7\}$; for gears, the ranges are $\{3,4,5\}$ and $\{6,7,8\}$. Random seeds are never shared across splits. The final dataset (Table~\ref{tab:data}) was generated in parallel on a compute cluster (\S\ref{sec:compute}).
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+ & Train & Validation & Test (ID) & Test (OOD) \\
+\midrule
+Blocks (Task A) & 7{,}488 & 1{,}800 & 1{,}800 & 1{,}800 \\
+Gears (Task B) & 7{,}500 & 1{,}800 & 1{,}800 & 1{,}800 \\
+\bottomrule
+\end{tabular}
+\caption{Number of scenes per split (all exactly balanced between classes). Block counterfactual set: 400 pairs (800 scenes) with $n\in\{3,4,5,6\}$.}
+\label{tab:data}
+\end{table}
+
+% ---------------------------------------------------------------- 4 METHOD
+\section{Methodology: Showing and Explaining the Failure}
+\label{sec:method}
+
+\subsection{Step 1: zero-shot evaluation}
+We assessed two open-weight VLMs belonging to the same family, Qwen2-VL-2B-Instruct and Qwen2-VL-7B-Instruct \citep{wang2024qwen2vl}, using bfloat16. Each scene was posed using three paraphrased prompts that request a one-word answer. We began with greedy decoding. Both models responded ``\textsc{unstable}'' for virtually every block scene (\S\ref{sec:results}), rendering accuracy meaningless: a constant response achieves about $50\%$ regardless of what the model perceives. We consequently \emph{scored} each scene: letting $z_{\text{un}}$ and $z_{\text{st}}$ denote the log-probabilities of the first token of ``\textsc{unstable}'' and ``\textsc{stable}'' at the first answer position (summed over a few casings), the score equals $z_{\text{un}}-z_{\text{st}}$, averaged across the three prompts. We report the area under the ROC curve (AUC; $0.5$ corresponds to chance), which is independent of the model's bias toward a particular word, together with 95\% bootstrap intervals over scenes. For gears, ``clockwise'' and ``counterclockwise'' begin with the same token, so the gear prompts request a single letter (A or B). The VLM evaluation sets are small (100 block scenes and 60 gear scenes per cell) owing to the cluster time limits (\S\ref{sec:compute}).
+
+\paragraph{Hypotheses.}
+\begin{description}[leftmargin=2.2em,style=nextline]
+\item[H1] Zero-shot VLMs are close to chance on Task A.
+\item[H2] As scene complexity ($n$) increases, accuracy drops faster for VLMs than for humans. \emph{(Not tested: no human panel was collected.)}
+\item[H3] On counterfactual pairs, VLM scores do not order the stable and unstable member of a pair better than chance.
+\end{description}
+
+\subsection{Step 2: perception-versus-reasoning diagnostic}
+\label{sec:diagnostic}
+For every scene, we ask the \emph{same} question with different input settings:
+$C_{\text{img}}$ (image only), $C_{\text{txt}}$ (a JSON description of $\sigma(s)$ with object sizes and positions, no image), and $C_{\text{both}}$.
+We define the \emph{perception gap}
+\begin{equation}
+\Delta_P = \mathrm{AUC}(C_{\text{txt}}) - \mathrm{AUC}(C_{\text{img}}),
+\end{equation}
+estimated with a paired bootstrap over scenes (we use AUC in place of accuracy because of the bias described above). The decision rule was fixed in advance (Table~\ref{tab:decision}).
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{3.2cm}p{3.2cm}p{7.6cm}@{}}
+\toprule
+Image score & Text score & Interpretation \\
+\midrule
+low (near chance) & high & \textbf{Perception bottleneck}: the model is able to reason from a correct state, yet it does not pull that state out of the pixels. \\
+low & low & \textbf{Reasoning / missing world model}: even an exact state does not produce a correct prediction. \\
+high & high & No failure on this task. \\
+high & low & Unexpected; points to a formatting or serialization artifact. \\
+\bottomrule
+\end{tabular}
+\caption{Decision rule for the diagnostic, fixed before the experiments.}
+\label{tab:decision}
+\end{table}
+
+One caveat applies: a text description is also an easier \emph{format}, not merely an easier perception problem. We did not complete the $C_{\text{both}}$ condition for the 7B model, and we did not run chain-of-thought controls.
+
+\begin{figure}[t]
+\centering
+\resizebox{\linewidth}{!}{%
+\begin{tikzpicture}[
+  node distance=7mm and 9mm,
+  box/.style={draw, rounded corners=2pt, align=center, font=\small,
+              minimum height=9mm, inner sep=4pt, fill=gray!8},
+  prop/.style={box, fill=blue!8},
+  diag/.style={box, fill=orange!14},
+  arr/.style={-{Stealth[length=2.2mm]}, thick}
+]
+\node[box] (gen) {PyBullet\\scene generator};
+\node[box, right=of gen, yshift=9mm] (img) {rendered\\image $x(s)$};
+\node[box, right=of gen, yshift=-9mm] (state) {structured\\state $\sigma(s)$};
+\node[box, below=9mm of gen] (lab) {simulator\\label $y(s)$};
+
+\node[diag, right=14mm of img] (vimg) {VLM\\$C_{\mathrm{img}}$};
+\node[diag, right=14mm of state] (vtxt) {VLM\\$C_{\mathrm{txt}}$};
+\node[diag, right=12mm of $(vimg)!0.5!(vtxt)$, xshift=2mm] (cmp) {compare:\\$\Delta_P$, AUC};
+
+\node[prop, right=12mm of cmp, yshift=14mm] (p1) {P1 tool use};
+\node[prop, below=2mm of p1] (p2) {P2 CNN/ViT};
+\node[prop, below=2mm of p2] (p3) {P3 state models};
+\node[prop, below=2mm of p3] (p4) {P4 LoRA};
+
+\draw[arr] (gen) -- (img);
+\draw[arr] (gen) -- (state);
+\draw[arr] (img) -- (vimg);
+\draw[arr] (state) -- (vtxt);
+\draw[arr] (vimg) -- (cmp);
+\draw[arr] (vtxt) -- (cmp);
+\draw[arr] (gen) -- (lab);
+\draw[arr, dashed] (lab.east) -| node[pos=0.25, above, font=\scriptsize] {scoring} (cmp.south);
+\draw[arr] (cmp.east) -- ++(4mm,0) |- (p1.west);
+\draw[arr] (cmp.east) -- ++(4mm,0) |- (p4.west);
+\end{tikzpicture}}
+\caption{Experimental pipeline. Simulator-generated scenes feed the two diagnostic
+conditions (orange); the outcome of the diagnostic determines which interventions
+(blue, \S\ref{sec:solutions}) are most informative to pursue.}
+\label{fig:pipeline}
+\end{figure}
+
+% ---------------------------------------------------------------- 5 SOLUTIONS
+\section{Interventions}
+\label{sec:solutions}
+
+We evaluated a series of interventions ranked by cost. Every one is linked to a hypothesis, meaning that even a negative result provides useful information. We describe precisely what was implemented, since certain elements are simpler than what was originally proposed.
+
+\paragraph{P1: Simulator tool use (error-propagation analysis only).}
+A VLM would extract $\hat\sigma(s)$ from the image and pass it to the physics engine, whose output then becomes the answer. We did \emph{not} perform the VLM extraction step. We measured what it would have to achieve: Gaussian noise with standard deviation $\varsigma$ is added to each block's horizontal position, width and height in the \emph{true} state prior to simulation, and the outcome is scored against the true label. This represents an upper bound on tool-use accuracy as a function of extraction error. \emph{H4:} extraction must be accurate to within a few millimetres.
+
+\paragraph{P2: Supervised vision baselines.}
+A four-stage convolutional network (width $32$) and a ViT-Tiny \citep{dosovitskiy2021image} were trained from scratch on $128\times128$ images using cross-entropy for $40$ epochs (the best validation epoch was kept; three CNN seeds and five ViT seeds). \emph{H5:} a small model trained in distribution performs well at $n\le 4$ but degrades on the held-out larger scenes.
+
+\paragraph{P3: State-based sequence models (in place of a graph network).}
+To isolate reasoning from perception, the models are given the exact state $(x_k-x_0, w_k, h_k)$ at each level. We compare an MLP trained on the padded, flattened sequence (with no sharing across levels) against a two-layer GRU run from the top block downward (with weights shared across levels, mirroring how a support computation proceeds), trained either to classify stability or to regress $\log$ of the maximum displacement (stability then follows from the $\epsilon$ threshold). Five seeds for each. This is simpler than the object-centric graph dynamics model with a multi-step rollout loss proposed earlier; we did not train a rollout model. \emph{H6:} a structure that matches the problem generalizes to larger $n$ better than an unstructured learner.
+
+\paragraph{P4: LoRA fine-tuning (pilot).}
+We kept Qwen2-VL-2B frozen and trained low-rank updates $W' = W + \tfrac{\alpha}{r}BA$ ($r=16$) on the attention projections \citep{hu2022lora}, using $600$ block images for one epoch ($150$ steps, batch $4$). A bigger run ($1{,}000$ steps per epoch) exceeded the time limit because it was too slow. \emph{H7:} fine-tuning boosts in-distribution accuracy, but does not improve extrapolation.
+
+\paragraph{P5: Calibration and abstention.}
+We report the expected calibration error \citep{naeini2015obtaining} both with and without temperature scaling \citep{guo2017calibration}, fitted solely on the in-distribution validation split. We tested MC dropout \citep{gal2016dropout} on a single CNN variant (dropout $0.3$, $20$ samples). For the state models, we report selective prediction (accuracy after abstaining on the least-confident predictions). We did not assess verbalized confidence from the VLM.
+
+% ---------------------------------------------------------------- 6 SETUP
+\section{Experimental Setup}
+\label{sec:setup}
+
+\paragraph{Statistics.}
+Accuracy intervals are Wilson $95\%$ intervals \citep{wilson1927probable}; given $n_{\text{eval}}$ scenes, the half-width at $p=0.5$ is approximately $1.96\sqrt{0.25/n_{\text{eval}}}$, i.e.\ $\pm 10$ points for $100$ scenes and $\pm 2$ points for $1{,}800$. Condition differences are computed with a paired bootstrap across scenes. Results for trained models are reported as means over seeds, together with the standard deviation across seeds. Counterfactual-pair accuracy measures the proportion of pairs in which \emph{both} members are classified correctly (a constant predictor scores $0$; independent coin flips score $0.25$).
+
+\paragraph{Computing resources.}
+\label{sec:compute}
+The large-scale experiments were conducted on the University at Buffalo Center for Computational Research (CCR) cluster via the Slurm scheduler, using a course allocation. Zero-shot VLM scoring, LoRA training, and CNN/ViT training all required GPUs (single $48$\,GB-class A40/L40S cards under the cluster's class QoS, with $24$\,h per job and four submitted jobs per user), and a 7B-parameter VLM in bfloat16 requires about $16$\,GB for the weights alone. Dataset generation relied on $16$ CPU cores. Overall, the experiments consumed approximately $65$ GPU-hours, counting jobs that were halted at their time limit. The cluster enabled the multi-seed design and the 7B evaluation in practice, but its constraints also influenced the study: several jobs timed out, so the CNN results are based on three seeds and the 7B scoring is limited to block scenes.
+
+% ---------------------------------------------------------------- 7 RESULTS
+\section{Results}
+\label{sec:results}
+
+\subsection{Zero-shot VLMs}
+
+\paragraph{Greedy decoding is degenerate.}
+Across all $1{,}965$ block prompts (image, text, and image+text conditions), the 7B model responded ``\textsc{unstable}''. The 2B model behaved the same way on $100\%$ of the image-only and text-only block prompts, and on roughly $90$--$93\%$ of the image+text prompts. Consequently, accuracy was $0.45$--$0.51$, the same across conditions, with $\Delta_P=0$ exactly. This indicates a strong response bias but reveals nothing about perception or reasoning, which motivated the use of probability scoring.
+
+\paragraph{Probability scoring.}
+Table~\ref{tab:vlm} indicates that the scores carry only a weak signal: AUCs range from $0.55$ to $0.66$ on blocks, and most intervals include $0.5$. Only three OOD intervals (the 2B model with image and with text, and the 7B model with image) exclude $0.5$, and only narrowly, with lower ends of $0.52$--$0.54$; given how many comparisons were made and the lack of a consistent image-versus-text pattern, we do not interpret these as evidence of a stability concept. For gears, the 2B model is at or below chance under both conditions.
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Model & Task, split & $C_{\text{img}}$ AUC & $C_{\text{txt}}$ AUC & $\Delta_P$ [95\% CI] \\
+\midrule
+Qwen2-VL-2B & Blocks, ID & $0.60\ [0.49,0.71]$ & $0.58\ [0.47,0.69]$ & $-0.02\ [-0.14,+0.09]$ \\
+Qwen2-VL-2B & Blocks, OOD & $0.66\ [0.54,0.76]$ & $0.64\ [0.52,0.73]$ & $-0.02\ [-0.20,+0.15]$ \\
+Qwen2-VL-7B & Blocks, ID & $0.57\ [0.45,0.68]$ & $0.62\ [0.50,0.73]$ & $+0.05\ [-0.10,+0.19]$ \\
+Qwen2-VL-7B & Blocks, OOD & $0.64\ [0.53,0.75]$ & $0.55\ [0.43,0.66]$ & $-0.10\ [-0.25,+0.05]$ \\
+Qwen2-VL-2B & Gears, ID & $0.41\ [0.26,0.56]$ & $0.40\ [0.25,0.55]$ & $-0.02\ [-0.22,+0.19]$ \\
+Qwen2-VL-2B & Gears, OOD & $0.46\ [0.31,0.61]$ & $0.55\ [0.40,0.70]$ & $+0.10\ [-0.11,+0.32]$ \\
+\bottomrule
+\end{tabular}
+\caption{Zero-shot probability-scoring results (AUC; $0.5$ is chance), with 100 block scenes and 60 gear scenes per cell, averaged over three prompt paraphrases. $\Delta_P=\mathrm{AUC}(C_{\text{txt}})-\mathrm{AUC}(C_{\text{img}})$ with a paired bootstrap interval. Every interval for $\Delta_P$ includes zero.}
+\label{tab:vlm}
+\end{table}
+
+\paragraph{Counterfactual pairs.}
+For every pair, we examined whether the model assigns a higher score to the unstable member than to the stable one. This occurs in $0.500$ of $100$ pairs for the 2B model ($95\%$ CI $[0.41,0.60]$) and in $0.526$ of $57$ pairs for the 7B model ($[0.40,0.65]$): there is no sensitivity to a one-block change.
+
+\paragraph{Diagnostic outcome.}
+In Table~\ref{tab:decision}, both the image and text scores are low and $\Delta_P$ is statistically indistinguishable from zero, placing it in the ``reasoning / missing world model'' row: providing the exact state as text did not help. However, with $60$--$100$ scenes per cell, a modest effect (AUC up to about $0.75$) cannot be ruled out, and a model so strongly biased toward a single answer may simply be a poor fit for this prompt format. We therefore frame this as \emph{no evidence of a perception-only bottleneck} rather than as proof of a reasoning failure.
+
+\subsection{Trained models}
+
+Table~\ref{tab:trained} and Figure~\ref{fig:gen} summarize the blocks task.
+
+\begin{table}[h]
+\centering
+\small
+\renewcommand{\arraystretch}{1.1}
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Model (input) & Seeds & ID & OOD ($n{=}5$--$7$) & Counterfact. & Pairs both correct & OOD ECE \\
+\midrule
+CNN (image) & 3 & $93.8\pm0.4$ & $84.6\pm0.8$ & $71.0$ & $42.4$ & $0.105$ \\
+CNN + dropout (image) & 3 & $94.0$ & $84.7$ & $70.7$ & $42.2$ & $0.096$ \\
+ViT-Tiny (image) & 5 & $82.9\pm0.3$ & $70.5\pm1.1$ & $56.9$ & $19.0$ & $0.255$ \\
+MLP (exact state) & 5 & $99.2\pm0.2$ & $59.4\pm3.5$ & $71.1$ & $42.6$ & $0.388$ \\
+GRU, label (exact state) & 5 & $99.1\pm0.1$ & $88.3\pm0.6$ & $79.8$ & $59.7$ & $0.105$ \\
+GRU, displacement (exact state) & 5 & $99.2\pm0.1$ & $90.6\pm1.2$ & $81.4$ & $63.0$ & $0.081$ \\
+\bottomrule
+\end{tabular}}
+\caption{Blocks task, accuracy (\%) for models trained from scratch (mean $\pm$ standard deviation across seeds where a spread is given). ID: $n\in\{2,3,4\}$, 1{,}800 scenes; OOD: $n\in\{5,6,7\}$, 1{,}800 scenes; counterfactual set: 800 scenes (400 pairs). ECE is before temperature scaling.}
+\label{tab:trained}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.92\linewidth]{fig_block_generalization.png}
+\caption{In-distribution versus out-of-distribution accuracy on the blocks task. Error bars are the standard deviation across seeds.}
+\label{fig:gen}
+\end{figure}
+
+\paragraph{Extrapolation depends on architecture.}
+On exact state, the MLP and GRU are indistinguishable in distribution ($99.2\%$ and $99.1\%$), but they diverge on taller towers: GRU $88.3\%$ versus MLP $59.4\%$ (the MLP drops to $53\%$ at $n=7$, compared with $82\%$ for the GRU). Regressing displacement performs slightly better than classifying the label ($90.6\%$ vs.\ $88.3\%$); the seed ranges overlap only marginally, so we regard this as suggestive. The image CNN, which must also perceive the scene, achieves $84.6\%$ OOD---close to the state GRU and far above the state MLP---while the small ViT performs clearly worse. In these small models, then, how well the architecture fit the problem mattered more than whether the input was an image or the exact state. The GRU's accuracy still declines with $n$ ($93\%$, $89\%$, $82\%$ at $n=5,6,7$), so extrapolation is improved rather than solved.
+
+\paragraph{Counterfactual pairs.}
+Even the best trained model gets both members of only $63\%$ of pairs right, and the image CNN $42\%$, so appearance cues contribute substantially to the classification accuracy.
+
+\paragraph{Gears.}
+The CNN reaches $96.3\%$ ID and $79.8\%$ OOD (three seeds); the ViT-Tiny stays near chance ($56.3\%$ and $51.2\%$, five seeds).
+
+\paragraph{Calibration and abstention.}
+Temperature scaling fitted on in-distribution validation data substantially reduces in-distribution ECE (for example, ViT $0.14\to0.05$), but out-of-distribution ECE remains high. Abstention helps only when confidence is informative: on OOD scenes, the GRU's accuracy increases from $0.883$ to about $0.95$ when it abstains on its least-confident $40\%$, while the MLP increases only from $0.594$ to $0.644$, because it is confidently wrong ($\mathrm{ECE}=0.39$).
+
+\subsection{Simulator tool use (P1)}
+Table~\ref{tab:p1} displays the error-propagation curve for the small local test sets ($240$ ID scenes, $240$ OOD scenes, $120$ counterfactual scenes; two noise draws per scene). Given exact state, the simulator is correct by construction. Accuracy remains at or above $95\%$ only when extraction errors are around $5$\,mm, while the near-boundary counterfactual scenes drop below $70\%$ at $10$\,mm. Tool use is thus only as effective as the perception step that supplies it; we did not examine whether a VLM can achieve this level of accuracy.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+Noise $\varsigma$ (mm) & 0 & 2 & 5 & 10 & 20 & 30 & 50 \\
+\midrule
+ID & 1.00 & 1.00 & 0.97 & 0.91 & 0.84 & 0.76 & 0.71 \\
+OOD & 1.00 & 0.99 & 0.95 & 0.91 & 0.85 & 0.78 & 0.73 \\
+Counterfactual & 1.00 & 0.95 & 0.87 & 0.69 & 0.60 & 0.61 & 0.54 \\
+\bottomrule
+\end{tabular}
+\caption{Accuracy of simulating a perturbed state against the true label (upper bound for tool use, as a function of extraction error).}
+\label{tab:p1}
+\end{table}
+
+\subsection{LoRA pilot (P4)}
+After $150$ steps on $600$ images, the fine-tuned 2B model achieved $54.0\%$ ID and $54.0\%$ OOD (200 scenes each, $95\%$ CI roughly $[47,61]$) plus $51.5\%$ on the counterfactual set, with only $4\%$ of pairs being both correct. This suggests the output is nearly constant. The run is too small to evaluate H7: we are unable to determine whether fine-tuning at a larger scale would be beneficial.
+
+\subsection{Status of the hypotheses}
+
+\begin{table}[H]
+\centering
+\small
+\renewcommand{\arraystretch}{1.15}
+\begin{tabular}{@{}p{0.9cm}p{5.0cm}p{8.6cm}@{}}
+\toprule
+ & Claim & Status \\
+\midrule
+H1 & Zero-shot VLMs perform near chance on blocks & \textbf{Supported with caveats}: AUC $0.55$--$0.66$, with most CIs including $0.5$; answers are nearly constant ($90$--$100\%$) under greedy decoding. Two models from a single family; no human baseline. \\
+H2 & VLMs degrade more quickly than humans as $n$ increases & \textbf{Not tested} (no human panel). \\
+H3 & Counterfactual pairs perform at chance & \textbf{Supported}: pair-ordering of $0.50$ and $0.53$. \\
+H4 & Tool use requires mm-level extraction & \textbf{Supported as an upper bound} ($\ge 95\%$ only up to roughly $5$\,mm); VLM extraction was not tested. \\
+H5 & A small trained model performs well ID, worse OOD & \textbf{Supported}: CNN $93.8\to84.6$, ViT $82.9\to70.5$ (blocks); CNN $96.3\to79.8$ (gears). \\
+H6 & A structured model generalizes better & \textbf{Mixed}: the GRU ($88$--$91\%$) outperforms the MLP ($59\%$) and slightly outperforms the image CNN ($84.6\%$), but this effect stems from weight sharing rather than structure in general. A graph network was not tested. \\
+H7 & Fine-tuning helps ID but not OOD & \textbf{Inconclusive} (the pilot did not learn). \\
+\bottomrule
+\end{tabular}
+\caption{Hypotheses and what the evidence supports.}
+\label{tab:hyp}
+\end{table}
+
+% ---------------------------------------------------------------- 8 LIMITS
+\section{Discussion and Limitations}
+\label{sec:limits}
+
+\paragraph{What the evidence supports.}
+Across two open-weight VLMs, we observe no dependable graded sensitivity to physical stability from images, nor any to a one-block counterfactual change; providing them the exact state in text form does not alter this. The results from the trained models indicate why a simple remedy is unlikely to concern input modality alone: even a model supplied with perfect state fails to extrapolate unless its architecture is suited to the computation, and a convolutional network operating on pixels can come close to that performance on in-range scenes. The tool-use analysis measures how accurate perception would have to be for an external simulator to be of help.
+
+\paragraph{Limitations.}
+\begin{itemize}
+  \item \textbf{Narrow model coverage.} A single VLM family (Qwen2-VL, 2B and 7B) and one prompt format with three paraphrases. We did not evaluate proprietary models, so we cannot generalize broadly to ``VLMs''.
+\item \textbf{Small VLM evaluation sets.} With $60$--$100$ scenes per cell, the intervals are wide. Before hitting its time limit, the 7B scoring did not cover gears, the image+text condition, or the full counterfactual set, and we do not know why it ran much slower than the 2B model.
+\item \textbf{Prompt bias.} Greedy decoding yielded a constant answer, so the main VLM analysis is based on probability scores. These depend on the first-token approximation and on the prompts that were used.
+\item \textbf{No human baseline.} Since we did not collect a human panel, H2 remains untested and we cannot report a human reference accuracy.
+\item \textbf{Interpretation of architecture effects.} The GRU and MLP differ along several dimensions at once (recurrence, capacity, and how inputs are arranged). We frame the result as consistent with weight sharing mattering, rather than as proof.
+\item \textbf{Trained-model scope.} The CNN results are based on three seeds (time limit). The P3 models are not graph networks and do not roll out dynamics.
+\item \textbf{P1 and P4 are partial.} P1 is an upper-bound analysis on small test sets, not an end-to-end VLM tool-use system. The LoRA run is a pilot study.
+\item \textbf{Synthetic, single-simulator data.} Clean rendered boxes and gears in one physics engine (PyBullet, $3$\,s rollouts, $\epsilon=0.05$\,m); conclusions about real photographs remain untested. We also do not report how often simulator and analytic labels disagreed in the final build.
+\item \textbf{Scope.} Two task families do not cover physical reasoning in general (fluids, deformables, contact-rich manipulation).
+\end{itemize}
+
+% ---------------------------------------------------------------- 9 CONCLUSION
+\section{Conclusion}
+\label{sec:conclusion}
+We created block-stability and gear-rotation tasks labelled by a simulator, with difficulty control, counterfactual pairs, and a compositional split, and used them to test whether VLMs understand physics. Two Qwen2-VL models exhibited at most weak, statistically fragile sensitivity to stability, none to counterfactual changes, and no gain from being given the exact state as text. For models trained from scratch, extrapolation to larger scenes depended far more on architecture than on whether the input was an image or the exact state. Our best trained model (a GRU over exact state) achieved $91\%$ on taller towers, and a simulator would be near-perfect if perception could provide state accurate to within a few millimetres. The natural next steps are a larger, more diverse set of VLMs with proper human baselines, an end-to-end VLM-to-simulator pipeline evaluated against the error-propagation curve, a fine-tuning run at an evaluable scale, and object-centric graph dynamics models.
+
+% ---------------------------------------------------------------- REFERENCES
+\begin{thebibliography}{23}
+\setlength{\bibhang}{0.5in}
+\providecommand{\natexlab}[1]{#1}
+
+\bibitem[Bakhtin et~al.(2019)]{bakhtin2019phyre}
+Bakhtin, A., van~der Maaten, L., Johnson, J., Gustafson, L., \& Girshick, R. (2019). PHYRE: A new benchmark for physical reasoning. In \emph{Advances in Neural Information Processing Systems} (Vol.~32). Curran Associates.
+
+\bibitem[Battaglia et~al.(2013)]{battaglia2013simulation}
+Battaglia, P. W., Hamrick, J. B., \& Tenenbaum, J. B. (2013). Simulation as an engine of physical scene understanding. \emph{Proceedings of the National Academy of Sciences, 110}(45), 18327--18332.
+
+\bibitem[Battaglia et~al.(2016)]{battaglia2016interaction}
+Battaglia, P., Pascanu, R., Lai, M., Rezende, D. J., \& Kavukcuoglu, K. (2016). Interaction networks for learning about objects, relations and physics. In \emph{Advances in Neural Information Processing Systems} (Vol.~29). Curran Associates.
+
+\bibitem[Bear et~al.(2021)]{bear2021physion}
+Bear, D. M., Wang, E., Mrowca, D., Binder, F., Tung, H.-Y. F., Pramod, R. T., Holdaway, C., Tao, S., Smith, K., Sun, F.-Y., Fei-Fei, L., Kanwisher, N., Tenenbaum, J. B., Yamins, D. L. K., \& Fan, J. (2021). Physion: Evaluating physical prediction from vision in humans and machines. In \emph{Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks}.
+
+\bibitem[Chow et~al.(2025)]{chow2025physbench}
+Chow, W., Mao, J., Li, B., Seita, D., Guizilini, V., \& Wang, Y. (2025). PhysBench: Benchmarking and enhancing vision-language models for physical world understanding. In \emph{Proceedings of the International Conference on Learning Representations (ICLR)}. \url{https://arxiv.org/abs/2501.16411}
+
+\bibitem[Coumans \& Bai(2016--2021)]{coumans2021pybullet}
+Coumans, E., \& Bai, Y. (2016--2021). \emph{PyBullet, a Python module for physics simulation for games, robotics and machine learning} [Computer software]. \url{http://pybullet.org}
+
+\bibitem[Dosovitskiy et~al.(2021)]{dosovitskiy2021image}
+Dosovitskiy, A., Beyer, L., Kolesnikov, A., Weissenborn, D., Zhai, X., Unterthiner, T., Dehghani, M., Minderer, M., Heigold, G., Gelly, S., Uszkoreit, J., \& Houlsby, N. (2021). An image is worth 16x16 words: Transformers for image recognition at scale. In \emph{Proceedings of the International Conference on Learning Representations (ICLR)}.
+
+\bibitem[Gal \& Ghahramani(2016)]{gal2016dropout}
+Gal, Y., \& Ghahramani, Z. (2016). Dropout as a Bayesian approximation: Representing model uncertainty in deep learning. In \emph{Proceedings of the 33rd International Conference on Machine Learning} (Vol.~48, pp.~1050--1059). PMLR.
+
+\bibitem[Gao et~al.(2023)]{gao2023pal}
+Gao, L., Madaan, A., Zhou, S., Alon, U., Liu, P., Yang, Y., Callan, J., \& Neubig, G. (2023). PAL: Program-aided language models. In \emph{Proceedings of the 40th International Conference on Machine Learning} (Vol.~202, pp.~10764--10799). PMLR.
+
+\bibitem[Guo et~al.(2017)]{guo2017calibration}
+Guo, C., Pleiss, G., Sun, Y., \& Weinberger, K. Q. (2017). On calibration of modern neural networks. In \emph{Proceedings of the 34th International Conference on Machine Learning} (Vol.~70, pp.~1321--1330). PMLR.
+
+\bibitem[Hu et~al.(2022)]{hu2022lora}
+Hu, E. J., Shen, Y., Wallis, P., Allen-Zhu, Z., Li, Y., Wang, S., Wang, L., \& Chen, W. (2022). LoRA: Low-rank adaptation of large language models. In \emph{Proceedings of the International Conference on Learning Representations (ICLR)}.
+
+\bibitem[Lake et~al.(2017)]{lake2017building}
+Lake, B. M., Ullman, T. D., Tenenbaum, J. B., \& Gershman, S. J. (2017). Building machines that learn and think like people. \emph{Behavioral and Brain Sciences, 40}, Article e253.
+
+\bibitem[Lerer et~al.(2016)]{lerer2016learning}
+Lerer, A., Gross, S., \& Fergus, R. (2016). Learning physical intuition of block towers by example. In \emph{Proceedings of the 33rd International Conference on Machine Learning} (Vol.~48, pp.~430--438). PMLR.
+
+\bibitem[Liu et~al.(2023)]{liu2023minds}
+Liu, R., Wei, J., Gu, S. S., Wu, T.-Y., Vosoughi, S., Cui, C., Zhou, D., \& Dai, A. M. (2023). Mind's Eye: Grounded language model reasoning through simulation. In \emph{Proceedings of the International Conference on Learning Representations (ICLR)}.
+
+\bibitem[Moravec(1988)]{moravec1988mind}
+Moravec, H. (1988). \emph{Mind children: The future of robot and human intelligence}. Harvard University Press.
+
+\bibitem[Naeini et~al.(2015)]{naeini2015obtaining}
+Naeini, M. P., Cooper, G. F., \& Hauskrecht, M. (2015). Obtaining well calibrated probabilities using Bayesian binning. In \emph{Proceedings of the AAAI Conference on Artificial Intelligence} (pp.~2901--2907). AAAI Press.
+
+\bibitem[Rahmanzadehgervi et~al.(2024)]{rahmanzadehgervi2024blind}
+Rahmanzadehgervi, P., Bolton, L., Taesiri, M. R., \& Nguyen, A. T. (2024). Vision language models are blind: Failing to translate detailed visual features into words. In \emph{Proceedings of the Asian Conference on Computer Vision (ACCV)}. \url{https://arxiv.org/abs/2407.06581}
+
+\bibitem[Riochet et~al.(2022)]{riochet2018intphys}
+Riochet, R., Castro, M. Y., Bernard, M., Lerer, A., Fergus, R., Izard, V., \& Dupoux, E. (2022). IntPhys 2019: A benchmark for visual intuitive physics understanding. \emph{IEEE Transactions on Pattern Analysis and Machine Intelligence}. \url{https://doi.org/10.1109/TPAMI.2021.3083839}
+
+\bibitem[Schick et~al.(2023)]{schick2023toolformer}
+Schick, T., Dwivedi-Yu, J., Dess{\`i}, R., Raileanu, R., Lomeli, M., Zettlemoyer, L., Cancedda, N., \& Scialom, T. (2023). Toolformer: Language models can teach themselves to use tools. In \emph{Advances in Neural Information Processing Systems} (Vol.~36). Curran Associates.
+
+\bibitem[Tong et~al.(2024)]{tong2024eyes}
+Tong, S., Liu, Z., Zhai, Y., Ma, Y., LeCun, Y., \& Xie, S. (2024). Eyes wide shut? Exploring the visual shortcomings of multimodal LLMs. In \emph{Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)}. \url{https://arxiv.org/abs/2401.06209}
+
+\bibitem[Wang et~al.(2024)]{wang2024qwen2vl}
+Wang, P., Bai, S., Tan, S., Wang, S., Fan, Z., Bai, J., Chen, K., Liu, X., Wang, J., Ge, W., Fan, Y., Dang, K., Du, M., Ren, X., Men, R., Liu, D., Zhou, C., Zhou, J., \& Lin, J. (2024). \emph{Qwen2-VL: Enhancing vision-language model's perception of the world at any resolution} (arXiv:2409.12191). arXiv. \url{https://arxiv.org/abs/2409.12191}
+
+\bibitem[Wilson(1927)]{wilson1927probable}
+Wilson, E. B. (1927). Probable inference, the law of succession, and statistical inference. \emph{Journal of the American Statistical Association, 22}(158), 209--212.
+
+\bibitem[Yi et~al.(2020)]{yi2020clevrer}
+Yi, K., Gan, C., Li, Y., Kohli, P., Wu, J., Torralba, A., \& Tenenbaum, J. B. (2020). CLEVRER: Collision events for video representation and reasoning. In \emph{Proceedings of the International Conference on Learning Representations (ICLR)}.
+
+\end{thebibliography}
+
+\end{document}

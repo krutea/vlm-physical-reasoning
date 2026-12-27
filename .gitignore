@@ -6,3 +6,11 @@ data/generated/
 *.pt
 *.pth
 .DS_Store
+
+# project additions
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.tgz
+slurm-*.out
